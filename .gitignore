@@ -1,0 +1,34 @@
+# ─── Sensitive Config Files (NEVER commit these) ─────────────────────────────
+exam_pro/app/Config/database.php
+exam_pro/app/Config/gemini.php
+
+# ─── CakePHP Cache & Temp ──────────────────────────────────────────────────────
+exam_pro/app/tmp/cache/
+exam_pro/app/tmp/logs/
+exam_pro/app/tmp/sessions/
+exam_pro/app/tmp/tests/
+exam_pro/app/tmp/*.php
+exam_pro/app/tmp/installed.txt
+
+# ─── Logs ───────────────────────────────────────────────────────────────────────
+*.log
+exam_pro/app/webroot/error_log
+
+# ─── OS & Editor junk ──────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.suo
+*.user
+
+# ─── PHP uploads & user content ────────────────────────────────────────────────
+exam_pro/app/webroot/img/student_thumb/*
+exam_pro/app/webroot/img/student_photo/*
+!exam_pro/app/webroot/img/student_thumb/.gitkeep
+!exam_pro/app/webroot/img/student_photo/.gitkeep
+
+# ─── Node (if ever used) ───────────────────────────────────────────────────────
+node_modules/
+npm-debug.log
